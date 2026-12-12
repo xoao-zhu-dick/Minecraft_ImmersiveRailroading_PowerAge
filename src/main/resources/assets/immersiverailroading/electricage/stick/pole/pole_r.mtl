@@ -1,0 +1,42 @@
+# Blender 4.4.0 MTL File: 'None'
+# www.blender.org
+
+newmtl Default
+Ns 4.999998
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd E:/files/_important/minecraft/minecraft/1211allreserved/IR_PowerAge/models/irelectricage-pack-1.0.0/assets/immersiverailroading/electricage/_textures/utilites.png
+
+newmtl Default.001
+Ns 4.999998
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd E:/files/_important/minecraft/minecraft/1211allreserved/IR_PowerAge/models/irelectricage-pack-1.0.0/assets/immersiverailroading/electricage/_textures/utilites.png
+
+newmtl Default.002
+Ns 4.999998
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd E:/files/_important/minecraft/minecraft/1211allreserved/IR_PowerAge/models/irelectricage-pack-1.0.0/assets/immersiverailroading/electricage/_textures/utilites.png
+
+newmtl Default.003
+Ns 4.999998
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd E:/files/_important/minecraft/minecraft/1211allreserved/IR_PowerAge/models/irelectricage-pack-1.0.0/assets/immersiverailroading/electricage/_textures/utilites.png

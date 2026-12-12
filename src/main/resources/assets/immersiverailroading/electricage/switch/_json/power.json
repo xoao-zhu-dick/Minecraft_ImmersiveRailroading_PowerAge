@@ -1,0 +1,13 @@
+{
+  "category": "switch",
+  "model": "power.obj",
+  "display_name": "隔离开关（供电）",
+  "animations": [
+    {
+      "control_group": "TOGGLE1",
+      "animatrix": "switch/amin/power.anim",
+      "mode": "PLAY_BOTH",
+      "frames_per_tick": 3.0
+    }
+  ]
+}

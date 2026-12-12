@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "transportation",
+  "key": {
+    "P": {
+      "item": "immersiverailroading:item_plate"
+    },
+    "W": {
+      "item": "immersiverailroading:item_large_wrench"
+    }
+  },
+  "pattern": [
+    " P ",
+    " W ",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "irelectricage:catenary_wrench"
+  }
+}

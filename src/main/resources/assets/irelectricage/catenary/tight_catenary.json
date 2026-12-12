@@ -1,0 +1,5 @@
+{
+  "model": "irelectricage:catenary/heavy",
+  "display_name": "承力索（紧）",
+  "straight": true
+}

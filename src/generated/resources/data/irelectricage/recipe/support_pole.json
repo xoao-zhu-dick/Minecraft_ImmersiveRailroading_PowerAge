@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "transportation",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    "I I",
+    "III",
+    " I "
+  ],
+  "result": {
+    "count": 1,
+    "id": "irelectricage:support_pole"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "model": "irelectricage:catenary/heavy",
+  "display_name": "第三轨供电",
+  "rigid": true
+}

@@ -1,0 +1,28 @@
+{
+  "style": "styleA",
+  "description": "Groups containing _dis are invisible anchors. Children follow their anchor; line and pole stretch between their two anchors; cl connects ct bottom to h_main top; ct top sits on the messenger.",
+  "invisible": [
+    "h_std_dis", "l_std_dis", "h_pose_dis", "pose_dis",
+    "line_h_dis", "line_l_dis", "pole_h_dis", "pole_l_dis"
+  ],
+  "anchors": {
+    "h_std_dis": "upper_fixed_rope",
+    "l_std_dis": "lower_fixed_rope",
+    "h_pose_dis": "messenger_at_track",
+    "pose_dis": "contact_wire_at_track"
+  },
+  "children": {
+    "h_main": "h_std_dis",
+    "h_pose_dis": "h_std_dis",
+    "l_main": "l_std_dis",
+    "clip": "pose_dis"
+  },
+  "segments": {
+    "line": ["line_h_dis", "line_l_dis"],
+    "pole": ["pole_h_dis", "pole_l_dis"],
+    "cl": ["ct.bottom", "h_main.top"]
+  },
+  "top": {
+    "ct": "h_pose_dis"
+  }
+}

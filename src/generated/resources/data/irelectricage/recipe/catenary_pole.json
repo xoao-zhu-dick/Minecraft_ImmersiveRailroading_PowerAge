@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "transportation",
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "immersiverailroading:item_plate"
+    }
+  },
+  "pattern": [
+    "P",
+    "I",
+    "P"
+  ],
+  "result": {
+    "count": 1,
+    "id": "irelectricage:catenary_pole"
+  }
+}

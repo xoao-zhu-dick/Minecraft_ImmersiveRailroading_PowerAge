@@ -1,0 +1,6 @@
+{
+  "category": "circuit",
+  "model": "irelectricage:block/support_pole",
+  "display_name": "默认供电回路",
+  "default": true
+}

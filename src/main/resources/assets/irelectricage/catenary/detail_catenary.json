@@ -1,0 +1,5 @@
+{
+  "model": "irelectricage:catenary/simple",
+  "display_name": "普通柔性接触网（带细节）",
+  "component": "c_node"
+}

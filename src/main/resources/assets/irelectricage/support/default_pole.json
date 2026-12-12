@@ -1,0 +1,6 @@
+{
+  "category": "pole",
+  "model": "irelectricage:block/support_pole",
+  "display_name": "默认支柱",
+  "default": true
+}

@@ -1,0 +1,6 @@
+{
+  "category": "rod",
+  "model": "irelectricage:block/support_pole",
+  "display_name": "默认定位杆",
+  "default": true
+}

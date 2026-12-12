@@ -1,0 +1,19 @@
+{
+  "category": "switch",
+  "model": "continue.obj",
+  "display_name": "隔离开关（合闸）",
+  "animations": [
+    {
+      "control_group": "TOGGLE3",
+      "animatrix": "switch/amin/connect_b.anim",
+      "mode": "PLAY_BOTH",
+      "frames_per_tick": 3.0
+    },
+    {
+      "control_group": "TOGGLE1",
+      "animatrix": "switch/amin/connect_m.anim",
+      "mode": "PLAY_BOTH",
+      "frames_per_tick": 3.0
+    }
+  ]
+}
